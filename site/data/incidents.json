@@ -7,9 +7,9 @@
       "status": "open",
       "severity": "unavailable",
       "first_detected_at": "2026-11-26T09:29:38Z",
-      "last_observed_at": "2026-12-01T10:52:56Z",
+      "last_observed_at": "2026-12-01T14:26:38Z",
       "resolved_at": null,
-      "consecutive_failures_peak": 32,
+      "consecutive_failures_peak": 33,
       "evidence": {
         "observed_http_statuses": []
       }
