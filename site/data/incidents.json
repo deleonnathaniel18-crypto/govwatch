@@ -2,6 +2,19 @@
   "schema_version": "1.0",
   "incidents": [
     {
+      "id": "inc-pagasa-wis2-api-20261208T093141Z",
+      "source_id": "pagasa-wis2-api",
+      "status": "open",
+      "severity": "unavailable",
+      "first_detected_at": "2026-12-08T09:31:41Z",
+      "last_observed_at": "2026-12-08T09:31:41Z",
+      "resolved_at": null,
+      "consecutive_failures_peak": 2,
+      "evidence": {
+        "observed_http_statuses": []
+      }
+    },
+    {
       "id": "inc-doh-portal-20261206T013355Z",
       "source_id": "doh-portal",
       "status": "resolved",
