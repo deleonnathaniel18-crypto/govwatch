@@ -4,11 +4,11 @@
     {
       "id": "inc-pagasa-wis2-api-20261208T093141Z",
       "source_id": "pagasa-wis2-api",
-      "status": "open",
+      "status": "resolved",
       "severity": "unavailable",
       "first_detected_at": "2026-12-08T09:31:41Z",
-      "last_observed_at": "2026-12-08T09:31:41Z",
-      "resolved_at": null,
+      "last_observed_at": "2026-12-08T13:38:32Z",
+      "resolved_at": "2026-12-08T13:38:32Z",
       "consecutive_failures_peak": 2,
       "evidence": {
         "observed_http_statuses": []
