@@ -4,11 +4,11 @@
     {
       "id": "inc-dof-main-portal-20261213T062218Z",
       "source_id": "dof-main-portal",
-      "status": "open",
+      "status": "resolved",
       "severity": "unavailable",
       "first_detected_at": "2026-12-13T06:22:18Z",
-      "last_observed_at": "2026-12-13T09:56:58Z",
-      "resolved_at": null,
+      "last_observed_at": "2026-12-13T13:45:46Z",
+      "resolved_at": "2026-12-13T13:45:46Z",
       "consecutive_failures_peak": 3,
       "evidence": {
         "observed_http_statuses": [
