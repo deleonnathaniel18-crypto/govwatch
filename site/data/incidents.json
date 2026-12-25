@@ -2,6 +2,21 @@
   "schema_version": "1.0",
   "incidents": [
     {
+      "id": "inc-dof-main-portal-20261225T205310Z",
+      "source_id": "dof-main-portal",
+      "status": "open",
+      "severity": "unavailable",
+      "first_detected_at": "2026-12-25T20:53:10Z",
+      "last_observed_at": "2026-12-25T20:53:10Z",
+      "resolved_at": null,
+      "consecutive_failures_peak": 2,
+      "evidence": {
+        "observed_http_statuses": [
+          504
+        ]
+      }
+    },
+    {
       "id": "inc-dof-main-portal-20261213T062218Z",
       "source_id": "dof-main-portal",
       "status": "resolved",
