@@ -212,12 +212,12 @@
         "avg_latency_ms": 844
       },
       "2026-12-27": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 604
+        "avg_latency_ms": 838
       }
     },
     "psa-openstat-portal": {
@@ -430,12 +430,12 @@
         "avg_latency_ms": 2
       },
       "2026-12-27": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
-        "avg_latency_ms": 4
+        "restricted": 2,
+        "avg_latency_ms": 3
       }
     },
     "psa-main-portal": {
@@ -648,12 +648,12 @@
         "avg_latency_ms": 2
       },
       "2026-12-27": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
-        "avg_latency_ms": 3
+        "restricted": 2,
+        "avg_latency_ms": 2
       }
     },
     "data-gov-ph-portal": {
@@ -866,12 +866,12 @@
         "avg_latency_ms": 1580
       },
       "2026-12-27": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 1581
+        "avg_latency_ms": 1515
       }
     },
     "data-gov-ph-ckan-api": {
@@ -1084,12 +1084,12 @@
         "avg_latency_ms": 1027
       },
       "2026-12-27": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 231
+        "avg_latency_ms": 214
       }
     },
     "philgeps-open-data": {
@@ -1302,12 +1302,12 @@
         "avg_latency_ms": 3332
       },
       "2026-12-27": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 1234
+        "avg_latency_ms": 1140
       }
     },
     "dbm-main-portal": {
@@ -1520,12 +1520,12 @@
         "avg_latency_ms": 2482
       },
       "2026-12-27": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 1905
+        "avg_latency_ms": 1758
       }
     },
     "coa-main-portal": {
@@ -1738,11 +1738,11 @@
         "avg_latency_ms": 4
       },
       "2026-12-27": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
+        "restricted": 2,
         "avg_latency_ms": 4
       }
     },
@@ -1956,12 +1956,12 @@
         "avg_latency_ms": 699
       },
       "2026-12-27": {
-        "checks": 1,
+        "checks": 2,
         "success": 1,
-        "issues": 0,
+        "issues": 1,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 715
+        "avg_latency_ms": 5458
       }
     },
     "dict-main-portal": {
@@ -2174,11 +2174,11 @@
         "avg_latency_ms": 4
       },
       "2026-12-27": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
+        "restricted": 2,
         "avg_latency_ms": 2
       }
     },
@@ -2392,11 +2392,11 @@
         "avg_latency_ms": 2
       },
       "2026-12-27": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
+        "restricted": 2,
         "avg_latency_ms": 2
       }
     },
@@ -2610,11 +2610,11 @@
         "avg_latency_ms": 2
       },
       "2026-12-27": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
+        "restricted": 2,
         "avg_latency_ms": 2
       }
     },
@@ -2828,12 +2828,12 @@
         "avg_latency_ms": 1284
       },
       "2026-12-27": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 1223
+        "avg_latency_ms": 1152
       }
     },
     "house-congress-portal": {
@@ -3046,11 +3046,11 @@
         "avg_latency_ms": 2
       },
       "2026-12-27": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
+        "restricted": 2,
         "avg_latency_ms": 2
       }
     },
@@ -3264,12 +3264,12 @@
         "avg_latency_ms": 16
       },
       "2026-12-27": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
-        "avg_latency_ms": 44
+        "restricted": 2,
+        "avg_latency_ms": 30
       }
     },
     "pagasa-wis2-api": {
@@ -3636,12 +3636,12 @@
         "avg_latency_ms": 2016
       },
       "2026-12-27": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 2121
+        "avg_latency_ms": 1808
       }
     },
     "phivolcs-portal": {
@@ -3854,12 +3854,12 @@
         "avg_latency_ms": 1190
       },
       "2026-12-27": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 1432
+        "avg_latency_ms": 1296
       }
     },
     "doh-portal": {
@@ -4072,11 +4072,11 @@
         "avg_latency_ms": 2
       },
       "2026-12-27": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
+        "restricted": 2,
         "avg_latency_ms": 2
       }
     },
@@ -4290,12 +4290,12 @@
         "avg_latency_ms": 326
       },
       "2026-12-27": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
-        "avg_latency_ms": 224
+        "restricted": 2,
+        "avg_latency_ms": 206
       }
     },
     "dpwh-portal": {
@@ -4508,12 +4508,12 @@
         "avg_latency_ms": 928
       },
       "2026-12-27": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 1017
+        "avg_latency_ms": 928
       }
     },
     "dswd-portal": {
@@ -4726,12 +4726,12 @@
         "avg_latency_ms": 2326
       },
       "2026-12-27": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 2515
+        "avg_latency_ms": 2383
       }
     },
     "bir-portal": {
@@ -4944,12 +4944,12 @@
         "avg_latency_ms": 1238
       },
       "2026-12-27": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 1142
+        "avg_latency_ms": 1093
       }
     },
     "comelec-portal": {
@@ -5162,12 +5162,12 @@
         "avg_latency_ms": 1
       },
       "2026-12-27": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
-        "avg_latency_ms": 1
+        "restricted": 2,
+        "avg_latency_ms": 0
       }
     },
     "bsp-main-portal": {
