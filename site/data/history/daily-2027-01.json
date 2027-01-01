@@ -4,231 +4,231 @@
   "sources": {
     "psa-openstat-api": {
       "2027-01-01": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 894
+        "avg_latency_ms": 1074
       }
     },
     "psa-openstat-portal": {
       "2027-01-01": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
+        "restricted": 2,
         "avg_latency_ms": 2
       }
     },
     "psa-main-portal": {
       "2027-01-01": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
-        "avg_latency_ms": 6
+        "restricted": 2,
+        "avg_latency_ms": 4
       }
     },
     "data-gov-ph-portal": {
       "2027-01-01": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 1331
+        "avg_latency_ms": 1528
       }
     },
     "data-gov-ph-ckan-api": {
       "2027-01-01": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 1391
+        "avg_latency_ms": 1543
       }
     },
     "philgeps-open-data": {
       "2027-01-01": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 983
+        "avg_latency_ms": 1116
       }
     },
     "dbm-main-portal": {
       "2027-01-01": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 1739
+        "avg_latency_ms": 1794
       }
     },
     "coa-main-portal": {
       "2027-01-01": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
-        "avg_latency_ms": 5
+        "restricted": 2,
+        "avg_latency_ms": 4
       }
     },
     "dof-main-portal": {
       "2027-01-01": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 575
+        "avg_latency_ms": 640
       }
     },
     "dict-main-portal": {
       "2027-01-01": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
+        "restricted": 2,
         "avg_latency_ms": 2
       }
     },
     "official-gazette": {
       "2027-01-01": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
+        "restricted": 2,
         "avg_latency_ms": 2
       }
     },
     "foi-portal": {
       "2027-01-01": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
-        "avg_latency_ms": 4
+        "restricted": 2,
+        "avg_latency_ms": 3
       }
     },
     "senate-portal": {
       "2027-01-01": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 991
+        "avg_latency_ms": 1173
       }
     },
     "house-congress-portal": {
       "2027-01-01": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
+        "restricted": 2,
         "avg_latency_ms": 2
       }
     },
     "supreme-court-portal": {
       "2027-01-01": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
-        "avg_latency_ms": 9
+        "restricted": 2,
+        "avg_latency_ms": 8
       }
     },
     "pagasa-portal": {
       "2027-01-01": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 1811
+        "avg_latency_ms": 2001
       }
     },
     "phivolcs-portal": {
       "2027-01-01": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 1126
+        "avg_latency_ms": 1521
       }
     },
     "doh-portal": {
       "2027-01-01": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
+        "restricted": 2,
         "avg_latency_ms": 4
       }
     },
     "deped-portal": {
       "2027-01-01": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
-        "avg_latency_ms": 216
+        "restricted": 2,
+        "avg_latency_ms": 218
       }
     },
     "dpwh-portal": {
       "2027-01-01": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 686
+        "avg_latency_ms": 801
       }
     },
     "dswd-portal": {
       "2027-01-01": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 2050
+        "avg_latency_ms": 2186
       }
     },
     "bir-portal": {
       "2027-01-01": {
-        "checks": 1,
-        "success": 1,
+        "checks": 2,
+        "success": 2,
         "issues": 0,
         "unavailable": 0,
         "restricted": 0,
-        "avg_latency_ms": 898
+        "avg_latency_ms": 1050
       }
     },
     "comelec-portal": {
       "2027-01-01": {
-        "checks": 1,
+        "checks": 2,
         "success": 0,
         "issues": 0,
         "unavailable": 0,
-        "restricted": 1,
+        "restricted": 2,
         "avg_latency_ms": 1
       }
     }
